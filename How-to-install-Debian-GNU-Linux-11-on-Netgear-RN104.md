@@ -80,4 +80,9 @@ setenv serverip 192.168.0.99
 saveenv
 ```
 
-* 
+* Get IP address, download the installer image and run it:  
+```  
+dhcp  
+tftp uImage_di_rn104  
+bootm  
+```  
